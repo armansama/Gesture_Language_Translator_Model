@@ -1,0 +1,18 @@
+opencv-python>=4.7,<5
+mediapipe>=0.10
+numpy>=1.24,<2
+scikit-learn>=1.2
+tensorflow==2.15.0
+keras==2.15.0
+flask>=2.2
+cvzone>=1.5.6
+pillow>=9.5
+requests>=2.31
+protobuf>=3.20.3,<5
+gTTS>=2.3
+# Optional (only needed for photo.py demo)
+# torch
+# diffusers
+# transformers
+# accelerate
+
